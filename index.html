@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Atelier Noir - Portfolio Tattoo</title>
+    <meta
+      name="description"
+      content="Portfolio tattoo immersif et cinematographique a Marseille. Une narration visuelle entre encre, peau et emotion."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Prata&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="grain-overlay" aria-hidden="true"></div>
+    <header class="site-header">
+      <a class="brand" href="#hero">Atelier Noir</a>
+      <nav class="main-nav">
+        <a href="#portfolio">Portfolio</a>
+        <a href="#about">Histoire</a>
+        <a href="#process">Process</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="hero" class="hero section">
+        <div class="hero-media">
+          <img
+            src="https://images.unsplash.com/photo-1565058379802-bbe93b2f703a?auto=format&fit=crop&w=1800&q=80"
+            alt="Tatouage blackwork detaille sur le bras"
+          />
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content reveal">
+          <p class="eyebrow">Recits graves dans la peau</p>
+          <h1>Tatouages blackwork - a Marseille</h1>
+          <p>
+            Chaque piece raconte une transition: ce que l'on laisse, ce que l'on
+            choisit de porter, et ce que l'on devient.
+          </p>
+          <a class="soft-cta" href="#portfolio">Entrer dans la galerie</a>
+        </div>
+      </section>
+
+      <section id="portfolio" class="portfolio section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Portfolio</p>
+          <h2>Galerie immersive</h2>
+        </div>
+
+        <div class="category-nav reveal" role="tablist" aria-label="Filtres du portfolio">
+          <button class="category-btn is-active" data-filter="all" role="tab">Tous</button>
+          <button class="category-btn" data-filter="rituel" role="tab">Rituel</button>
+          <button class="category-btn" data-filter="memoire" role="tab">Memoire</button>
+          <button class="category-btn" data-filter="mythe" role="tab">Mythe</button>
+        </div>
+
+        <div class="gallery-grid">
+          <article class="gallery-item reveal" data-category="rituel">
+            <img src="https://images.unsplash.com/photo-1542728928-1413d1894ed1?auto=format&fit=crop&w=1000&q=80" alt="Tatouage rituel dos" />
+            <div class="gallery-caption">
+              <p class="tag">Rituel</p>
+              <h3>Marque d'aube</h3>
+            </div>
+          </article>
+          <article class="gallery-item reveal" data-category="memoire">
+            <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=1000&q=80" alt="Tatouage portrait memoire" />
+            <div class="gallery-caption">
+              <p class="tag">Memoire</p>
+              <h3>Visage interieur</h3>
+            </div>
+          </article>
+          <article class="gallery-item reveal" data-category="mythe">
+            <img src="https://images.unsplash.com/photo-1513267048331-5611cad62e41?auto=format&fit=crop&w=1000&q=80" alt="Tatouage mythe sur epaule" />
+            <div class="gallery-caption">
+              <p class="tag">Mythe</p>
+              <h3>Orbite sacree</h3>
+            </div>
+          </article>
+          <article class="gallery-item reveal" data-category="rituel">
+            <img src="https://images.unsplash.com/photo-1515549832467-8783363e19b6?auto=format&fit=crop&w=1000&q=80" alt="Tatouage blackwork avant bras" />
+            <div class="gallery-caption">
+              <p class="tag">Rituel</p>
+              <h3>Silence noir</h3>
+            </div>
+          </article>
+          <article class="gallery-item reveal" data-category="memoire">
+            <img src="https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=1000&q=80" alt="Tatouage texte et symbole" />
+            <div class="gallery-caption">
+              <p class="tag">Memoire</p>
+              <h3>Lettre a soi</h3>
+            </div>
+          </article>
+          <article class="gallery-item reveal" data-category="mythe">
+            <img src="https://images.unsplash.com/photo-1518568814500-bf0f8d125f46?auto=format&fit=crop&w=1000&q=80" alt="Tatouage mythologique thorax" />
+            <div class="gallery-caption">
+              <p class="tag">Mythe</p>
+              <h3>Serment ancien</h3>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="about" class="about section">
+        <div class="about-layout">
+          <div class="about-story reveal">
+            <p class="eyebrow">A propos</p>
+            <h2>De l'encre comme langage intime</h2>
+            <p>
+              J'ai commence dans un petit atelier de nuit, entre musique lente et
+              lampes basses. Tres vite, j'ai compris que je ne tatouais pas des
+              motifs, mais des passages de vie.
+            </p>
+            <p>
+              Mon approche melange blackwork, textures organiques et composition
+              narrative. Chaque rendez-vous est un dialogue, chaque piece est un
+              pacte: une histoire qui reste.
+            </p>
+          </div>
+          <aside class="about-quote reveal">
+            <p>
+              "Un bon tatouage ne decrit pas une image. Il capte un moment qu'on
+              refuse d'oublier."
+            </p>
+          </aside>
+        </div>
+      </section>
+
+      <section id="social-proof" class="proof section">
+        <div class="proof-flow reveal">
+          <div class="proof-line">
+            <p>4.9/5 moyenne client</p>
+            <span>sur plus de 180 seances</span>
+          </div>
+          <div class="proof-line">
+            <p>"J'ai enfin l'impression d'habiter mon histoire."</p>
+            <span>- Camille</span>
+          </div>
+          <div class="proof-line">
+            <p>Publie dans Ink Stories et Noir Journal</p>
+            <span>Selection 2025</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="process" class="process section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Processus</p>
+          <h2>Une narration en quatre chapitres</h2>
+        </div>
+        <ol class="process-steps">
+          <li class="step reveal">
+            <h3>01. Conversation</h3>
+            <p>On pose l'intention, l'energie, les symboles qui doivent survivre au temps.</p>
+          </li>
+          <li class="step reveal">
+            <h3>02. Direction visuelle</h3>
+            <p>Je traduis votre recit en composition, rythme et texture noir et peau.</p>
+          </li>
+          <li class="step reveal">
+            <h3>03. Session</h3>
+            <p>Un espace calme, une execution precise, et une piece qui prend sa place.</p>
+          </li>
+          <li class="step reveal">
+            <h3>04. Cicatrisation guidee</h3>
+            <p>Suivi detaille pour que l'encre evolue exactement comme prevu.</p>
+          </li>
+        </ol>
+      </section>
+
+      <section id="faq" class="faq section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">FAQ</p>
+          <h2>Questions frequentes</h2>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item reveal">
+            <summary>Delais de rendez-vous ?</summary>
+            <p>Comptez 3 a 5 semaines selon la complexite et la zone.</p>
+          </details>
+          <details class="faq-item reveal">
+            <summary>Travaillez-vous sur anciens tatouages ?</summary>
+            <p>Oui, apres etude photo, je propose cover partiel, total ou integration.</p>
+          </details>
+          <details class="faq-item reveal">
+            <summary>Comment preparer ma session ?</summary>
+            <p>Bien dormir, manger avant, hydrater la peau et eviter alcool 24h avant.</p>
+          </details>
+        </div>
+      </section>
+
+      <section id="contact" class="contact section">
+        <div class="contact-media">
+          <img
+            src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=1600&q=80"
+            alt="Atelier tattoo sombre et cinematographique"
+          />
+        </div>
+        <div class="contact-overlay"></div>
+        <div class="contact-content reveal">
+          <p class="eyebrow">Contact</p>
+          <h2>Racontez votre prochain chapitre</h2>
+          <p>
+            Partagez votre idee, votre intention, vos references. Je reviens vers
+            vous avec une direction sur mesure.
+          </p>
+          <a class="soft-cta" href="mailto:contact@ateliernoir.paris">Demander une consultation</a>
+        </div>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
